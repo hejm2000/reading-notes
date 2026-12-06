@@ -1,62 +1,26 @@
 test-url: http://www.gstatic.com/generate_204
 proxies:
-- client-fingerprint: chrome
-  name: 🇹🇼 TW HUB-D-19
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  servername: px.ads.linkedin.com
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
 - name: 🇹🇼 TW HUB-D-23
   password: 2902c46c8493
   port: 443
-  server: er8u54dh.df6h451rh.xin
+  server: rtifgjdr.df6h451rh.xin
+  servername: docs.microsoft.com
   skip-cert-verify: true
-  sni: px.ads.linkedin.com
+  sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: HUB-D-66
-  password: admin
-  port: 8899
-  server: 47.242.19.215
-  skip-cert-verify: true
-  type: socks5
-  username: admin
-  udp: true
-- type: vless
-  name: HUB-C-40
-  server: free.fugui.lol
-  port: 47396
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: swdist.apple.com
-  sni: swdist.apple.com
-  skip-cert-verify: false
-  client-fingerprint: ios
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-- name: 🇭🇰 HK HUB-E-26
-  type: http
-  server: 119.28.24.235
-  port: 3128
-  tls: true
-  skip-cert-verify: true
-- cipher: chacha20-ietf-poly1305
-  name: HUB-D-59
-  password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
-  port: 1080
-  server: 213.176.16.147
-  type: ss
-  udp: true
 - type: ss
-  name: HUB-C-195
-  server: 202.50.253.72
+  name: HUB-C-196
+  server: 202.50.253.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: HUB-C-204
+  server: 202.50.253.81
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -73,8 +37,26 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: HUB-C-193
-  server: 202.50.253.18
+  name: HUB-C-194
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: HUB-C-201
+  server: 202.50.253.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: HUB-C-195
+  server: 202.50.253.72
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -99,85 +81,16 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- type: ss
-  name: HUB-C-198
-  server: 202.50.253.45
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: HUB-C-205
-  server: 47.254.143.169
+- cipher: 2022-blake3-chacha20-poly1305
+  name: HUB-D-10
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
+  server: 89.127.4.161
+  type: ss
   udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: HUB-C-204
-  server: 202.50.253.81
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: HUB-C-196
-  server: 202.50.253.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇸 US HUB-D-34
-  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
-  port: 35001
-  server: 104.223.109.230
-  skip-cert-verify: true
-  sni: bing.com
-  type: anytls
-  udp: true
-- type: ss
-  name: HUB-C-201
-  server: 202.50.253.63
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: HUB-E-15
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-- type: ss
-  name: HUB-C-194
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇯🇵 JP HUB-E-8
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo102-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
 - client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  name: HUB-D-13
+  name: HUB-D-2
   network: tcp
   port: 443
   reality-opts:
@@ -188,17 +101,62 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  xudp: true
-  packet-encoding: xudp
   servername: ger10.starmy.store
+- type: ss
+  name: HUB-C-193
+  server: 202.50.253.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: HUB-D-27
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: HUB-D-39
+  password: None
+  port: 9443
+  server: 152.233.16.174
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: HUB-D-40
+  port: 443
+  server: 149.36.51.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: HUB-D-51
+  network: ws
+  port: 443
+  server: 104.21.79.17
+  type: trojan
+  udp: true
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: '2560'
+  servername: nautica-cff.kloningstrife002.workers.dev
+  client-fingerprint: chrome
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  skip-cert-verify: false
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: HUB-D-72
+  name: HUB-D-66
   network: tcp
   port: 443
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 9.247.23.186
+  server: 104.224.47.81
   tls: true
   type: vless
   udp: true
@@ -206,92 +164,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: crops-video.download
-- name: HUB-D-2
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-  network: tcp
-- name: 🇺🇸 US HUB-E-16
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: HUB-D-24
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- type: vless
-  name: HUB-C-178
-  server: c2a3fcg.de27.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  servername: c2a3fcg.de27.hopnode.icu
-  sni: c2a3fcg.de27.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-- name: 🇸🇬 SG HUB-D-33
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 3456f1.cloudflare.182682.xyz
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /images
-- fingerprint: ''
-  name: HUB-D-82
-  password: dongtaiwang.com
-  port: 23550
-  server: ip5.934618.xyz
-  skip-cert-verify: false
-  sni: ip5.934618.xyz
-  type: anytls
-  udp: true
-  username: dongtaiwang.com
-- name: HUB-E-3
-  type: http
-  server: 84.17.47.123
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- type: vless
-  name: HUB-C-138
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: api-v1-6b10251e.vmagnum.win
-  sni: api-v1-6b10251e.vmagnum.win
-  skip-cert-verify: false
-- name: HUB-D-74
-  password: ''
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-  udp: true
 - type: vless
   name: HUB-C-163
   server: 94.228.222.89
@@ -307,69 +179,422 @@ proxies:
   reality-opts:
     public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
     short-id: 1c3e8241a8743df9
-- type: vless
-  name: HUB-C-161
-  server: 196.196.148.227
+- name: HUB-D-26
   port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
+  server: 146.70.123.98
+  skip-cert-verify: true
   tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  sni: 6d0d3ct.se5.h1clayd.shop
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  type: http
+  udp: true
+- name: HUB-E-14
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  tls: true
+  sni: 87.98.174.157
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: 🇭🇰 HK HUB-D-24
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  servername: docs.microsoft.com
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: HUB-D-13
+  network: tcp
+  port: 443
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
-- type: vless
-  name: HUB-C-131
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
+  server: 6d0d3ct.se5.h1clayd.shop
   tls: true
-  servername: db66aft.ch1.h1clayd.click
-  sni: db66aft.ch1.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
-- name: HUB-D-39
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
+  type: vless
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  xudp: true
+  packet-encoding: xudp
+  servername: 6d0d3ct.se5.h1clayd.shop
+- name: HUB-E-24
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  username: '''null'''
+  password: '''null'''
+  tls: true
+  sni: 87.98.174.157
   skip-cert-verify: true
-  sni: 84.17.47.147
+- name: HUB-E-19
+  type: http
+  server: 137.175.22.52
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- auth: APvw2anQUzbMc2SW8xa4dlyC
+  name: HUB-D-48
+  password: APvw2anQUzbMc2SW8xa4dlyC
+  port: 443
+  server: 212.16.92.54
+  skip-cert-verify: true
+  sni: xw600.tw.fastinterbf.com
+  type: vless
+  udp: true
+  client-fingerprint: firefox
+  encryption: none
+  network: xhttp
+  tls: true
+  uuid: 6cf23cdc-8797-473d-9fc6-634a76439cf9
+  xhttp-opts:
+    host: mother-earth.fyi
+    mode: packet-up
+    path: /api/v1/uploadFile
+    x-padding-bytes: 100-1000
+    x-padding-key: _dc
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
+    xudp: true
+    packet-encoding: xudp
+  servername: mother-earth.fyi
+- name: 🇺🇸 US HUB-E-13
+  type: hysteria2
+  server: 66.154.102.29
+  port: 8444
+  password: Hy2@66.154.102.29#Secure
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: HUB-D-25
+  password: None
+  port: 443
+  server: ru1.meowcat.me
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  client-fingerprint: chrome
+  network: xhttp
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+  servername: ru1.meowcat.me
+- name: 🇯🇵 JP HUB-E-20
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  username: bnVsbDpudWxs
+  tls: true
+  skip-cert-verify: true
+- type: ss
+  name: HUB-C-205
+  server: 47.254.143.169
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇨🇳 CN HUB-OM-57
+  type: masque
+  server: 162.159.198.1
+  port: 443
+  sni: zt-masque.cloudflareclient.com
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- name: 🇺🇸 US HUB-D-71
+  password: ''
+  port: 8443
+  server: 45.150.164.18
+  skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
+  username: ''
   udp: true
-- name: HUB-D-27
-  port: 6103
-  server: 87.98.174.157
+- down: ''
+  fingerprint: ''
+  name: HUB-D-58
+  obfs: ''
+  obfs-password: ''
+  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
+  port: 443
+  server: 138.124.241.81
+  skip-cert-verify: false
+  sni: media.embrofree.org
+  type: hysteria2
+  up: ''
+  udp: true
+- name: HUB-D-78
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- type: vless
+  name: HUB-C-40
+  server: free.fugui.lol
+  port: 47396
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: swdist.apple.com
+  sni: swdist.apple.com
+  skip-cert-verify: false
+  client-fingerprint: ios
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+- name: HUB-D-37
+  port: 443
+  server: 109.204.88.17
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: HUB-D-67
+  name: HUB-D-62
   network: tcp
-  port: 443
+  port: 31011
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 104.224.47.81
+    public-key: VMqtrdG6WWEfhmlAWTJAc3LEGCEdFq2V_Y-axewGZik
+    short-id: 2ca519018b29c299
+  server: 13.143.137.15
   tls: true
   type: vless
   udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
   xudp: true
   packet-encoding: xudp
-  servername: crops-video.download
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+- name: HUB-E-1
+  type: http
+  server: 84.17.47.124
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: HUB-D-45
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: HUB-E-4
+  type: http
+  server: 158.173.154.1
+  port: 9002
+  username: '''null'''
+  password: '''null'''
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US HUB-D-73
+  password: ''
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: HUB-D-56
+  port: 9002
+  server: 193.176.84.40
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: HUB-E-2
+  type: vless
+  server: 13.141.36.164
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  servername: ea3933t.fi1.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+    short-id: 8bb8b79f1b956c75
 - name: HUB-D-31
   port: 9002
-  server: 84.17.47.124
+  server: 193.176.84.26
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: HUB-D-43
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸 US HUB-D-44
+  password: 'null'
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: HUB-D-70
+  password: ''
+  port: 9443
+  server: 149.36.51.161
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: HUB-D-80
+  port: 9002
+  server: 193.176.84.30
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: HUB-D-64
+  password: sZnD8GTz
+  port: 42000
+  server: 144.225.47.68
+  skip-cert-verify: true
+  type: socks5
+  username: DJy1T0dt
+  udp: true
+- name: 🇹🇼 TW HUB-D-82
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+- name: 🇰🇷 KR HUB-E-21
+  type: http
+  server: 152.69.230.221
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: HUB-E-5
+  type: http
+  server: 167.172.172.190
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  sni: a7acacbe.acsnet.co
+  skip-cert-verify: true
+- name: 🇸🇬 SG HUB-E-27
+  type: http
+  server: 154.26.139.24
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- client-fingerprint: ios
+  encryption: none
+  name: HUB-D-19
+  network: tcp
+  port: 2053
+  server: 159.194.246.98
+  tls: true
+  type: trojan
+  udp: true
+  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
+  ws-opts:
+    path: /nl-tw
+    xudp: true
+    packet-encoding: xudp
+  servername: edu.ruangguru.com.r3xxe.eu.cc
+  password: 5GLNLmNZFM
+  skip-cert-verify: false
+  sni: 159.194.246.98
+- name: HUB-D-38
+  port: 9443
+  server: 46.199.75.105
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸 US HUB-D-72
+  password: 'null'
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- down: ''
+  fingerprint: ''
+  name: HUB-D-59
+  obfs: ''
+  obfs-password: ''
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: 177.3.221.167
+  skip-cert-verify: false
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  type: hysteria2
+  up: ''
+  udp: true
+- name: HUB-D-79
+  port: 9002
+  server: 193.176.84.33
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- type: ss
+  name: HUB-C-198
+  server: 202.50.253.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: HUB-D-36
+  port: 443
+  server: 87.120.103.242
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: HUB-D-1
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+  network: tcp
+- name: HUB-D-28
+  password: None
+  port: 9002
+  server: 193.176.84.24
   skip-cert-verify: true
   tls: true
   type: http
@@ -389,352 +614,161 @@ proxies:
   reality-opts:
     public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
     short-id: 1c3e8241a8743df9
-- name: HUB-D-30
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: HUB-E-11
-  type: http
-  server: 84.17.47.126
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: HUB-E-12
-  type: http
-  server: 158.173.154.5
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: HUB-D-29
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: HUB-D-55
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- name: 🇨🇳 CN HUB-OM-57
-  type: masque
-  server: 162.159.198.1
-  port: 443
-  sni: zt-masque.cloudflareclient.com
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: HUB-D-57
-  port: 9002
-  server: 193.176.84.40
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: HUB-D-44
-  port: 9002
-  server: 193.176.84.25
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: HUB-D-45
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- type: vless
-  name: HUB-C-133
-  server: 196.242.3.9
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  servername: c12d96t.es7.h1clayd.click
-  sni: c12d96t.es7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-- name: HUB-D-38
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: HUB-D-40
-  password: 'null'
-  port: 9002
-  server: 193.176.84.33
-  skip-cert-verify: true
-  sni: 193.176.84.33
-  tls: true
-  type: http
-  username: 'null'
+- name: HUB-D-32
+  password: JdFlrZhqHP
+  port: 1080
+  server: 69.16.157.244
+  type: socks5
+  username: ufCobhydz4Wd
   udp: true
 - name: HUB-D-46
-  password: 'null'
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: HUB-D-32
-  password: None
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: HUB-D-83
-  port: 9002
-  server: 193.176.84.40
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: HUB-D-68
-  network: raw
-  port: 31010
-  reality-opts:
-    public-key: KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E
-    short-id: 2fb1f0c5f355bb10
-  server: 13.143.137.15
-  tls: true
-  type: vless
-  udp: true
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-  xudp: true
-  packet-encoding: xudp
-  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
-- name: HUB-D-58
-  port: 9002
-  server: 193.176.84.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸 US HUB-E-19
-  type: http
-  server: 138.199.35.206
-  port: 9002
-  username: '''null'''
-  password: '''null'''
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 US HUB-D-42
   password: ''
-  port: 9002
-  server: 138.199.35.212
+  port: 443
+  server: 149.22.85.65
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: ''
   x-toolall-mihomo: true
-- type: vless
-  name: HUB-C-127
-  server: 55661dt.nl9.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  sni: 55661dt.nl9.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: HUB-D-56
-  port: 9002
-  server: 193.176.84.36
+- name: HUB-D-74
+  password: ''
+  port: 9443
+  server: 135.136.0.98
   skip-cert-verify: true
   tls: true
   type: http
+  username: ''
   udp: true
-- name: 🇸🇬 SG HUB-D-7
-  network: xhttp
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: cdn-genshin-v4-sg.damaoooo.com
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: vless
+- type: vless
+  name: HUB-C-110
+  server: free.fugui.lol
+  port: 19482
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+  flow: xtls-rprx-vision
   udp: true
-  ws-opts:
-    path: /images
-  client-fingerprint: chrome
   tls: true
-  uuid: bc473a68-a21a-407b-a0d3-35bb204bf26a
-  xhttp-opts:
-    host: cdn-genshin-v4-sg.damaoooo.com
-    mode: auto
-    path: /14fa083f-771a-4b79-82af-e2bc21729dbd
-  servername: cdn-genshin-v4-sg.damaoooo.com
-- name: HUB-D-63
-  password: 5GLNLmNZFM
-  port: 2053
-  server: 159.194.246.98
+  servername: swdist.apple.com
+  sni: swdist.apple.com
   skip-cert-verify: false
-  type: trojan
-  username: tB4vN7qP
-  udp: true
   client-fingerprint: ios
-  sni: 159.194.246.98
-  network: tcp
-- type: trojan
-  name: HUB-C-11
-  server: 104.248.107.186
-  port: 2053
-  password: f426d3c9-fb43-43c0-868b-898dfa451a74
-  udp: true
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+- name: 🇺🇸 US HUB-E-8
+  type: http
+  server: 138.199.35.209
+  port: 9002
+  username: '''null'''
+  password: None
   tls: true
-  servername: likejennie.pages.dev
-  sni: likejennie.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇹🇼 TW HUB-E-24
-  type: anytls
-  server: theme.lovehk.xyz
-  port: 443
-  password: 4c5cde65-1d74-4657-9813-85fa09d0107f
-  udp: true
-  sni: theme.lovehk.xyz
   skip-cert-verify: true
 - name: HUB-D-81
-  password: 'null'
-  port: 443
-  server: 134.65.17.77
+  port: 9002
+  server: 193.176.84.35
   skip-cert-verify: true
+  sni: www.bing.com
   tls: true
   type: http
-  username: 'null'
   udp: true
-- name: 🇺🇸 US HUB-E-14
-  type: http
-  server: 107.151.238.27
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  skip-cert-verify: true
-- type: ss
-  name: HUB-C-191
-  server: 47.254.149.88
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇸🇬 SG HUB-D-6
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2053
-  server: 62.171.141.237
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /images
-- type: vless
-  name: HUB-C-165
-  server: 95.81.123.150
+- client-fingerprint: safari
+  name: HUB-D-60
+  network: xhttp
   port: 8443
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
-  udp: true
-  tls: true
-  servername: make-academy.ru
-  sni: make-academy.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
   reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: 11fabcaec9235f38
-- name: 🇺🇸 US HUB-E-6
-  type: http
-  server: 66.153.187.90
-  port: 8090
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  server: r9.pythonmakemigreat.wiki
   tls: true
-  skip-cert-verify: true
-- name: 🇨🇳 CN HUB-OM-17
-  type: masque
-  server: 162.159.199.1
-  port: 1701
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
+  type: vless
   udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-8
-  type: masque
-  server: 162.159.198.2
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
+    xudp: true
+    packet-encoding: xudp
+  servername: stream.study.golangwikito.cfd
+- name: HUB-E-6
+  type: http
+  server: 193.233.75.115
   port: 443
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
+  username: '''null'''
+  password: '''null'''
+  tls: true
+  sni: 193.233.75.115
+  skip-cert-verify: true
+- name: HUB-E-12
+  type: http
+  server: 80.124.109.22
+  port: 8090
+  username: '''null'''
+  password: '''null'''
+  tls: true
+  sni: 80.124.109.22
+  skip-cert-verify: true
+- name: 🌎AM HUB-OM-629
+  type: http
+  server: 77.111.247.106
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: am2.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-2
+- name: 🌏AS HUB-OM-77
+  type: http
+  server: 77.111.247.26
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: as0.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-20
+- name: HUB-D-75
+  password: ''
+  port: 443
+  server: 149.88.96.12
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
   udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-26
+- name: 🌍EU HUB-OM-344
+  type: http
+  server: 77.111.247.26
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: eu1.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-2
+- name: 🌎AM HUB-OM-590
+  type: http
+  server: 77.111.247.26
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: am1.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-20
+- name: 🌎AM HUB-OM-584
+  type: http
+  server: 77.111.247.26
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: am1.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-14
+- name: 🇨🇳 CN HUB-OM-25
   type: masque
   server: 162.159.199.2
-  port: 4443
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-11
-  type: masque
-  server: 162.159.198.2
   port: 4500
   private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
   public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
@@ -746,24 +780,30 @@ proxies:
   dns:
   - 1.1.1.1
   - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-20
+- name: 🌏AS HUB-OM-123
+  type: http
+  server: 77.111.247.106
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: as1.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-9
+- name: 🌍EU HUB-OM-313
+  type: http
+  server: 77.111.247.35
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: eu0.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-28
+- name: 🇨🇳 CN HUB-OM-17
   type: masque
   server: 162.159.199.1
-  port: 8443
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-27
-  type: masque
-  server: 162.159.199.2
-  port: 8443
+  port: 1701
   private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
   public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
   ip: 172.16.0.2
@@ -788,24 +828,20 @@ proxies:
   dns:
   - 1.1.1.1
   - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-16
-  type: masque
-  server: 162.159.199.1
-  port: 500
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-12
+- name: 🌏AS HUB-OM-142
+  type: http
+  server: 77.111.247.106
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: as1.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-28
+- name: 🇨🇳 CN HUB-OM-8
   type: masque
   server: 162.159.198.2
-  port: 4443
+  port: 443
   private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
   public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
   ip: 172.16.0.2
@@ -816,146 +852,16 @@ proxies:
   dns:
   - 1.1.1.1
   - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-10
-  type: masque
-  server: 162.159.198.2
-  port: 1701
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-7
-  type: masque
-  server: 162.159.198.1
-  port: 8095
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-9
-  type: masque
-  server: 162.159.198.2
-  port: 500
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-14
-  type: masque
-  server: 162.159.198.2
-  port: 8095
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-28
-  type: masque
-  server: 162.159.199.2
-  port: 8095
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-13
-  type: masque
-  server: 162.159.198.2
-  port: 8443
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-23
-  type: masque
-  server: 162.159.199.2
-  port: 500
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-24
-  type: masque
-  server: 162.159.199.2
-  port: 1701
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-19
-  type: masque
-  server: 162.159.199.1
-  port: 4443
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-25
-  type: masque
-  server: 162.159.199.2
-  port: 4500
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
+- name: 🌍EU HUB-OM-513
+  type: http
+  server: 77.111.247.106
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: eu3.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-57
 - name: 🇨🇳 CN HUB-OM-6
   type: masque
   server: 162.159.198.1
@@ -970,38 +876,143 @@ proxies:
   dns:
   - 1.1.1.1
   - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-5
-  type: masque
-  server: 162.159.198.1
-  port: 4443
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-4
-  type: masque
-  server: 162.159.198.1
-  port: 4500
-  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
-  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
-  mtu: 1280
-  udp: true
-  remote-dns-resolve: true
-  dns:
-  - 1.1.1.1
-  - 2606:4700:4700::1111
-- name: 🇨🇳 CN HUB-OM-15
+- name: 🇨🇳 CN HUB-OM-16
   type: masque
   server: 162.159.199.1
+  port: 500
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: HUB-D-15
+  network: tcp
+  port: 25661
+  reality-opts:
+    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
+    short-id: 515609a16c7e755d
+  server: 196.196.149.13
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  xudp: true
+  packet-encoding: xudp
+  servername: drive-spain.peregrine-sub.net
+- name: 🌍EU HUB-OM-300
+  type: http
+  server: 77.111.247.35
   port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: eu0.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-15
+- name: 🌏AS HUB-OM-230
+  type: http
+  server: 77.111.247.35
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: as3.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-2
+- name: 🇨🇳 CN HUB-OM-24
+  type: masque
+  server: 162.159.199.2
+  port: 1701
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- name: 🌎AM HUB-OM-647
+  type: http
+  server: 77.111.247.106
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: am2.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-20
+- name: 🌎AM HUB-OM-527
+  type: http
+  server: 77.111.247.24
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: am0.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-14
+- name: 🇨🇳 CN HUB-OM-27
+  type: masque
+  server: 162.159.199.2
+  port: 8443
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- name: 🌏AS HUB-OM-285
+  type: http
+  server: 77.111.247.35
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: as3.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-57
+- name: 🇨🇳 CN HUB-OM-7
+  type: masque
+  server: 162.159.198.1
+  port: 8095
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- name: 🌏AS HUB-OM-66
+  type: http
+  server: 77.111.247.26
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: as0.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-9
+- name: 🇨🇳 CN HUB-OM-14
+  type: masque
+  server: 162.159.198.2
+  port: 8095
   private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
   public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
   ip: 172.16.0.2
@@ -1026,27 +1037,98 @@ proxies:
   dns:
   - 1.1.1.1
   - 2606:4700:4700::1111
-- type: vless
-  name: 🇺🇸 US HUB-C-182
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  sni: 0592efg.us8.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-- name: 🇨🇳 CN HUB-OM-21
+- name: 🇨🇳 CN HUB-OM-10
   type: masque
-  server: 162.159.199.1
-  port: 8095
+  server: 162.159.198.2
+  port: 1701
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- name: 🇨🇳 CN HUB-OM-9
+  type: masque
+  server: 162.159.198.2
+  port: 500
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- name: HUB-D-30
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🌍EU HUB-OM-362
+  type: http
+  server: 77.111.247.26
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: eu1.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-20
+- name: 🌍EU HUB-OM-419
+  type: http
+  server: 77.111.247.25
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: eu2.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-20
+- name: 🌍EU HUB-OM-416
+  type: http
+  server: 77.111.247.25
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: eu2.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-17
+- name: 🇨🇳 CN HUB-OM-13
+  type: masque
+  server: 162.159.198.2
+  port: 8443
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- name: HUB-E-3
+  type: http
+  server: 80.124.109.22
+  port: 8090
+  username: '''null'''
+  password: '''null'''
+  tls: true
+  skip-cert-verify: true
+- name: 🇨🇳 CN HUB-OM-11
+  type: masque
+  server: 162.159.198.2
+  port: 4500
   private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
   public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
   ip: 172.16.0.2
@@ -1071,10 +1153,171 @@ proxies:
   dns:
   - 1.1.1.1
   - 2606:4700:4700::1111
+- name: 🇨🇳 CN HUB-OM-28
+  type: masque
+  server: 162.159.199.2
+  port: 8095
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
 - name: 🇨🇳 CN HUB-OM-3
   type: masque
   server: 162.159.198.1
   port: 1701
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- name: 🌎AM HUB-OM-704
+  type: http
+  server: 77.111.244.210
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: am3.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-20
+- name: HUB-D-29
+  password: 'null'
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  sni: 84.17.47.147
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- type: vless
+  name: HUB-C-161
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  sni: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- name: HUB-D-22
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 141.98.41.80
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    path: /images
+- type: vless
+  name: HUB-C-133
+  server: 196.242.3.9
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  servername: c12d96t.es7.h1clayd.click
+  sni: c12d96t.es7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+    short-id: 81aa48dc17a132ee
+- name: 🌏AS HUB-OM-185
+  type: http
+  server: 77.111.244.37
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: as2.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-14
+- type: vless
+  name: HUB-C-37
+  server: 16b245t.us15.safetunn.shop
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 16b245t.us15.safetunn.shop
+  sni: 16b245t.us15.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc
+    short-id: 3cf39a81d92c6ad4
+- name: 🇨🇳 CN HUB-OM-23
+  type: masque
+  server: 162.159.199.2
+  port: 500
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- name: 🌏AS HUB-OM-191
+  type: http
+  server: 77.111.244.37
+  port: 443
+  username: F7DD4D76311AD7E5EE6544EE6CDAF31F618E84CE
+  password: eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ0QWk1R2FlaGlVSGFBLWJhdVoyMkxiX0pLNmVXdXBXbWpFVzFrRXdqVjBJIiwieSI6IksyYlJpX3Z0N29WR1BvY0hTc094LW5lRjhtSnBMSjVXT0ktSGVtN2lmakkifX0.m6rpGMprPNf0KWDyItbIS-h6J8lC_AELIcpxZX7AibHIt_KFAWb1BQ.2mRbB3uTo23hCHZs.Xi9RbDjpJxtAgNJ_5_hVXoWs1y4PXuXrDnvW56NEDC1qtxEzuoRoLjU7hBOfQo9KlV4z7IJKl93ic54dS1x-CLUPrt61zHam4YwcvYQdDot6ix2gIbCyENaTNxLmgp5tqZSzrbur8NQO2wtZ59vFeiQIEpjt5EiMu-OtaXVYcr8lsJa0aKwrlk-h-t8dxqhR1DXJUliO8LkZuIgUehepNpyVgzragppUvGj8bFBDDnq6VC9DvOm4IkopqZw6eByV_dnqGNPPaTP6t290_ujUY1d4-ouaS9PihT3KzKDR6MgBKwNg5CHUvp6w5tImwV8ypp-wkGGanSX1_LigGmaQG-4hPhGgZXS88l1I60li2VMk-9R8-oAzMu6zd_24RuBAAWbY.K62JntppRuar8S_7IfQYLA
+  tls: true
+  sni: as2.sec-tunnel.com
+  skip-cert-verify: false
+  dialer-proxy: 🇨🇳 CN HUB-OM-20
+- name: 🇨🇳 CN HUB-OM-5
+  type: masque
+  server: 162.159.198.1
+  port: 4443
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- type: vless
+  name: HUB-C-138
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: api-v1-6b10251e.vmagnum.win
+  sni: api-v1-6b10251e.vmagnum.win
+  skip-cert-verify: false
+- name: 🇨🇳 CN HUB-OM-4
+  type: masque
+  server: 162.159.198.1
+  port: 4500
   private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
   public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
   ip: 172.16.0.2
@@ -1099,46 +1342,182 @@ proxies:
   dns:
   - 1.1.1.1
   - 2606:4700:4700::1111
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: HUB-D-14
-  network: tcp
-  port: 25661
-  reality-opts:
-    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
-    short-id: 515609a16c7e755d
-  server: 196.196.149.13
-  tls: true
-  type: vless
-  udp: true
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  xudp: true
-  packet-encoding: xudp
-  servername: drive-spain.peregrine-sub.net
-- name: 🇭🇰 HK HUB-D-20
-  password: 2902c46c8493
-  port: 443
-  server: ibsdsf.df6h451rh.xin
-  servername: docs.microsoft.com
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
 - type: vless
-  name: HUB-C-61
-  server: 196.196.148.85
+  name: HUB-C-151
+  server: 13.141.36.121
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  servername: bdc5a0t.lt1.h1clayd.click
+  sni: bdc5a0t.lt1.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+- name: 🇨🇳 CN HUB-OM-26
+  type: masque
+  server: 162.159.199.2
+  port: 4443
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- name: 🇨🇳 CN HUB-OM-20
+  type: masque
+  server: 162.159.199.1
+  port: 8443
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- name: 🇺🇸 US HUB-E-15
+  type: socks5
+  server: disp.oxylabs.io
+  port: 8001
+  username: user-disp_7bfce1e5
+  password: Elysia20009=
+- type: vless
+  name: HUB-C-131
+  server: db66aft.ch1.h1clayd.click
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  servername: db66aft.ch1.h1clayd.click
+  sni: db66aft.ch1.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+- type: ss
+  name: HUB-C-192
+  server: 47.254.171.1
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇨🇳 CN HUB-OM-19
+  type: masque
+  server: 162.159.199.1
+  port: 4443
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- type: vless
+  name: HUB-C-34
+  server: xray-bzvhnc.cranl.net
+  port: 443
+  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
+  udp: true
+  tls: true
+  servername: xray-bzvhnc.cranl.net
+  sni: xray-bzvhnc.cranl.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+- type: vless
+  name: HUB-C-180
+  server: 196.242.10.38
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
+  servername: 15b171g.nl7.h1clayd.click
+  sni: 15b171g.nl7.h1clayd.click
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- name: 🇨🇳 CN HUB-OM-21
+  type: masque
+  server: 162.159.199.1
+  port: 8095
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
+- type: vless
+  name: HUB-C-140
+  server: 196.196.149.18
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 4935e4t.de25.h1clayd.click
+  sni: 4935e4t.de25.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+- type: vless
+  name: HUB-C-182
+  server: 153.56.230.6
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 0592efg.us8.h1clayd.click
+  sni: 0592efg.us8.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: edge
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+- name: 🇨🇳 CN HUB-OM-15
+  type: masque
+  server: 162.159.199.1
+  port: 443
+  private-key: MHcCAQEEIA3jKig/w8/Hp18d6f2Cr2DUhL78Fp3iGUqFrD9P6iTeoAoGCCqGSM49AwEHoUQDQgAELQrEmnNqBl20IEAMMIdafPKj65ngHZYWc91m2zj2NHwdAbq0avxEkXyNqS8BSiNWakmwK8GoTEJ+RQgaqryyMQ==
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:86b5:b044:3ad1:c8a:1083
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 2606:4700:4700::1111
 FilterHK: ^(?=.*(?i)(港|🇭🇰|HK|Hong|HKG))(?!.*5x).*$
 FilterSG: ^(?=.*(?i)(坡|🇸🇬|SG|Sing|SIN|XSP))(?!.*5x).*$
 FilterJP: ^(?=.*(?i)(日|🇯🇵|JP|Japan|NRT|HND|KIX|CTS|FUK))(?!.*(尼日利亚|5x)).*$
